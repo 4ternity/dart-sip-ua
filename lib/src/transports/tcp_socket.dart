@@ -1,4 +1,4 @@
-import '../../sip_ua.dart';
+import '../../sip_ua_webrtc_fixed.dart';
 import '../logger.dart';
 import 'socket_interface.dart';
 import 'tcp_socket_impl.dart';
