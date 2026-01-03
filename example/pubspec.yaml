@@ -22,7 +22,7 @@ dependencies:
   bloc: ^9.0.0
   flutter:
     sdk: flutter
-  sip_ua:
+  sip_ua_webrtc_fixed:
     path: ../
   shared_preferences: ^2.2.0
   permission_handler: ^11.1.0
