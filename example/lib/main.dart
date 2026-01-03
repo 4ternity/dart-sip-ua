@@ -6,7 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:logger/logger.dart';
 import 'package:flutter_webrtc/flutter_webrtc.dart';
 import 'package:provider/provider.dart';
-import 'package:sip_ua/sip_ua.dart';
+import 'package:sip_ua_webrtc_fixed/sip_ua_webrtc_fixed.dart';
 
 import 'src/about.dart';
 import 'src/callscreen.dart';

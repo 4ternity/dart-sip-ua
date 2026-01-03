@@ -7,7 +7,7 @@ import 'package:logger/logger.dart';
 import 'package:permission_handler/permission_handler.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:sip_ua/sip_ua.dart';
+import 'package:sip_ua_webrtc_fixed/sip_ua_webrtc_fixed.dart';
 
 import 'widgets/action_button.dart';
 

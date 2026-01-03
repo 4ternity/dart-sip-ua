@@ -1,4 +1,4 @@
-import '../sip_ua.dart';
+import '../sip_ua_webrtc_fixed.dart';
 import 'constants.dart' as DartSIP_C;
 import 'constants.dart';
 import 'exceptions.dart' as Exceptions;

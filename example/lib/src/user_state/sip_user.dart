@@ -1,4 +1,4 @@
-import 'package:sip_ua/sip_ua.dart';
+import 'package:sip_ua_webrtc_fixed/sip_ua_webrtc_fixed.dart';
 
 class SipUser {
   final String port;
